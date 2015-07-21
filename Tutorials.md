@@ -1,5 +1,5 @@
 <p><h2>The First Tutorials:</h2>
-Start here<br><br>
+Basics to getting started in coding. If you are new we recommend that you start here.<br><br>
 <a href="http://mally.stanford.edu/~sr/computing/basic-unix.html" target="_blank">Basic UNIX COMMANDS</a><br>
 <a href="http://htmldog.com/guides/html/beginner/" target="_blank">HTML Tutorial</a><br>
 <a href="http://www.w3schools.com/css/" target="_blank">CSS Tutorial</a></p>
