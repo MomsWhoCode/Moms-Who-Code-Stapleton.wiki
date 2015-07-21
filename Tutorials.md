@@ -11,4 +11,4 @@ We use github as our main point of collaboration<br><br>
 
 <p><h2>rails</h2>
 <a href="http://docs.railsbridge.org/intro-to-rails/" target="_blank">Intro to Rails</a><br>
-<a href="http://installfest.railsbridge.org/installfest/" target="_blank">Install Rails</a><br></p>
+<a href="http://installfest.railsbridge.org/installfest/" target="_blank">How to Install Rails</a><br></p>
