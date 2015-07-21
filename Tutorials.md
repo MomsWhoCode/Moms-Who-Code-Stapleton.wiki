@@ -4,7 +4,7 @@ Basics to getting started in coding. If you are new we recommend that you start 
 <a href="http://htmldog.com/guides/html/beginner/" target="_blank">HTML Tutorial</a><br>
 <a href="http://www.w3schools.com/css/" target="_blank">CSS Tutorial</a></p>
 
-<p><h2>github</h2> 
+<p><h2>GitHub</h2> 
 We use github as our main point of collaboration<br><br>
 <a href="https://docs.google.com/presentation/d/1RL5VSn3MGtrP3wCXboWj6CzOXDwsEB4BkfuRAMmIh-E/edit?pli=1#slide=id.p" target="_blank">github Presentation</a><br>
 <a href="http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf" target="_blank">GIT Cheat Sheet</a></p>
